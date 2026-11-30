@@ -50,14 +50,11 @@ const filteredProjects = computed(() => {
 
         <nav aria-label="Primary"
           class="flex items-center gap-3 text-sm font-medium text-neutral-600 sm:gap-6 dark:text-neutral-400">
-          <a href="#work" class="transition-colors hover:text-neutral-900 dark:hover:text-white">
-            Work
-          </a>
-          <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer"
+          <a href="https://github.com/https://github.com/AS31488" target="_blank" rel="noopener noreferrer"
             class="transition-colors hover:text-neutral-900 dark:hover:text-white">
             GitHub
           </a>
-          <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer"
+          <a href="https://www.linkedin.com/in/linkedin.com/in/adamhopkins3382" target="_blank" rel="noopener noreferrer"
             class="hidden transition-colors hover:text-neutral-900 sm:inline dark:hover:text-white">
             LinkedIn
           </a>
